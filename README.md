@@ -31,7 +31,7 @@ Python, pandas, scikit-learn, matplotlib, PyDESeq2, Google Colab
 ![PCA](pca.png)
 ![Volcano plot](volcano.png)
 
-Result tables: all_results.csv, top10_up.csv, top10_down.csv.
+Result tables: all_results.csv, all_results_with_symbols.csv (with gene names), top10_up.csv, top10_down.csv.
 
 ## Limits
 - Small sample size (14 vs 17).
