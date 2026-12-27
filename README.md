@@ -40,8 +40,7 @@ Result tables: all_results.csv, all_results_with_symbols.csv (with gene names), 
 - Bulk blood RNA-seq: differences can reflect changes in cell mix, not only gene activity.
 - COVID-19 samples mix severity (4 moderate, 8 severe, 2 ICU).
 - Repeat blood draws from the same patient: first draw kept.
-- Software: Python, pydeseq2 0.5.4, pandas 2.2.3. Thresholds (adjusted p < 0.05, |log2 fold change| > 1) were chosen by me, not tuned.## Results
-- 31 samples (14 COVID-19, 17 healthy); 35,410 genes tested after filtering.
+- Software: Python, pydeseq2 0.5.4, pandas 2.2.3. Thresholds (adjusted p < 0.05, |log2 fold change| > 1) were chosen by me, not tuned.
 - PCA: COVID-19 and healthy samples separate along PC1 (17.4% of variance). PC2 explains 8.5%. COVID-19 samples vary more than healthy ones.
 - Differential expression (PyDESeq2, padj < 0.05 and |log2 fold change| > 1): 3,394 significant genes, 3,064 higher and 330 lower in COVID-19.
 - Top up genes: 9 of 10 are cell-division genes (TK1, PLK1, RRM2, CCNA2, AURKB, UBE2C, TPX2, FOXM1, BIRC5). The 10th is IGHV4-59, an antibody gene. One possible reading is more dividing antibody-producing cells in COVID-19 blood. This is a hypothesis; bulk RNA-seq cannot separate cell types.
